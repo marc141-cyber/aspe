@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Me</title> <link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+    .sub-menu {
+    border: 3px solid goldenrod;
+    border-collapse: collapse;
+    width: 100%;
+    height: 7vh;
+    background-color: rgb(51, 100, 51);
+    position: fixed;
+    top: 7vh;
+    z-index: 999;
+}
+
+.table-row td {
+    border: 1px solid darkgoldenrod;
+    text-align: center;
+}
+
+.table-row a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-style: normal;
+    padding: 12px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: red;
+    align-items: center;
+    font-style: italic;
+}
+
+.s_t > div {
+    min-height: 100vh;
+    padding-top: 120px;
+    padding-bottom: 60px;
+}
+
+.s_t > div:nth-child(1) {
+    background-color: lightblue;
+}
+
+.s_t > div:nth-child(2) {
+    background-color: lightgoldenrodyellow;
+}
+
+.s_t > div:nth-child(3) {
+    background-color: lightgreen;
+}
+
+.s_t > div:nth-child(4) {
+    background-color: lightpink;
+}
+
+#latest, #birth, #educ, #ski {
+    scroll-margin-top: 14vh;
+}
+
+.room-t{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-text {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+
+.about-text h2 {
+    font-size: 1.5em;
+    margin: 20px 0 15px 0;
+    padding-left: 15px;
+}
+
+.about-text p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.a-img {
+    flex: 1;
+    text-align: center;
+}
+
+.a-img img {
+    width: 500px;
+    height: 500px;
+    border-radius: 20px;
+}
+.calendar {
+    width: 100%;
+    max-width: 800px;
+    margin: 40px auto;
+    border: 3px solid goldenrod;
+    border-collapse: collapse;
+    text-align: center;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    padding: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.calendar th {
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+    border: 1px solid goldenrod;
+}
+
+.calendar td {
+    height: 70px;
+    width: 70px;
+    font-size: 20px;
+    border: 1px solid goldenrod;
+    color: white;
+}
+
+.birthday {
+    background: linear-gradient(135deg, gold, orange);
+    color: white;
+    font-weight: bold;
+    border: 3px solid red;
+}
+.balon{
+    background-color: red;
+}
+ .carousel-item img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;  
+    color: black;
+}
+ .section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    }
+    
+    .card img {
+        height: 350px;
+        object-fit: cover;
+    }
+
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <ul class="main-nav">
+        <li><a href="index.html">My Portfolio</a></li>
+        <li><a href="index.html"><img src="logo.jpg" alt=""></a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="file.html">Profile</a></li>
+    </ul>
+</header>
+
+<table class="sub-menu">
+    <tr class="table-row">
+        <td><a href="#latest">LATEST</a></td>
+        <td><a href="#birth">BIRTHDAY</a></td>
+        <td><a href="#educ">EDUCATION</a></td>
+        <td><a href="#ski">SKILLS</a></td>
+    </tr>
+</table>
+        <div class="s_t">
+            <div id="latest" class="room-t">
+                <section class="about-text">
+                    <h1 class="update">LASTEST UPDATE ABOUT ME</h1>
+                    <p>Right now, I'm giving my all as a BSIT student at Apayao State College. I'm really trying my best to get better at coding — especially HTML and CSS. To be honest, it's not always easy. There are days when I feel stuck or overwhelmed. But I always remind myself why I started. I want to learn. I want to grow. Even if I only improve a little each day, that's enough to make me happy — because I know I'm still moving forward.</p>
+                    <h2>Description About Myself</h2>
+                    <p>I'm Carl Mark Aspe. I'm just a simple person, but I have big dreams. I try to be kind and helpful to others, even though I'm naturally shy, especially around new people. I don't think I'm exceptionally smart — maybe just average. But I believe that hard work and determination matter more than natural intelligence. I'm not the best yet, and that's okay. What's important is that I'm willing to learn, willing to fail, and willing to try again — one small step at a time.</p>
+                </section>
+                <section class="a-img">
+                    <img src="img.jpg" alt="photo" style= "background: white; ">
+                </section>
+            </div>
+
+
+    
+    <div id="birth">
+        <h2 style="text-align:center;">My Birthday</h2>
+
+        <table class="calendar">
+            <tr>
+                <th colspan="7">December 26 2003</th>
+            </tr>
+            <tr>
+                <th>SUN</th>
+                <th>MON</th>
+                <th>TUE</th>
+                <th>WED</th>
+                <th>THU</th>
+                <th>FRI</th>
+                <th>SAT</th>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>8</td>
+                <td>9</td>
+                <td>10</td>
+                <td>11</td>
+                <td>12</td>
+                <td>13</td>
+            </tr>
+            <tr>
+                <td>14</td>
+                <td>15</td>
+                <td>16</td>
+                <td>17</td>
+                <td>18</td>
+                <td>19</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>21</td>
+                <td>22</td>
+                <td>23</td>
+                <td>24</td>
+                <td>25</td>
+                <td class="balon">26</td>
+                <td>27</td>
+            </tr>
+            <tr>
+                <td>28</td>
+                <td>29</td>
+                <td>30</td>
+                <td>31</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+           <div id="educ" class="container py-5">
+                <h1 class="text-center mb-4">Educational Background</h1>
+
+                <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active text-center">
+                            <a href="college.html">
+                                <img src="colle.webp" class="edu-img d-block mx-auto" alt="College">
+                            </a>      
+                        </div>
+
+                        
+                        <div class="carousel-item text-center">
+                            <a href="highschool.html">
+                                <img src="highschool.jpg" class="edu-img d-block mx-auto" alt="high_school">
+                            </a>  
+                        </div>
+                    
+                        
+                        <div class="carousel-item text-center">
+                            <a href="elementary.html">
+                                <img src="elem.jpg" class="edu-img d-block mx-auto" alt="elementary">
+                            </a>  
+                        </div>
+
+                    </div> 
+
+                   
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+   <div id="ski">
+        <div class="container mt-5">
+            <div class="section-title">
+                <h2>My Skills</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="billiards.jpg" class="card-img-top " alt="">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Billiards</h5>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="basketball.jpg" class="card-img-top" alt="">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Basketball</h5>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-200">
+                        <img src="cellphone.webp" class="card-img-top" alt="">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Cellphone repair</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
